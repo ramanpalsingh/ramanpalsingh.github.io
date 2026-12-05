@@ -14,23 +14,34 @@
   <p><em>Last updated: 4 December 2026</em></p>
 
   <h2>Who uses this app</h2>
-  <p>This app is used only by its owner, Ramanpal Singh, to automate his own Gmail account.
+  <p>This app is used only by its owner, Ramanpal Singh, as a personal assistant for his own Google account.
      No other users are invited or supported.</p>
 
   <h2>What data it accesses</h2>
-  <p>With the owner's permission through Google sign-in, the app reads emails in the owner's Gmail inbox,
-     adds labels (such as Starred or Important), marks emails as read, and creates draft replies.
-     It does not send emails and does not access any other Google data.</p>
+  <p>With the owner's permission through Google sign-in, the app:</p>
+  <ul>
+    <li><strong>Gmail:</strong> reads emails in the owner's inbox, adds labels (such as Starred or Important),
+        marks emails as read, and sends replies or new emails <strong>only after the owner approves each one</strong>.</li>
+    <li><strong>Google Calendar:</strong> reads the owner's events and free/busy times, and creates an event
+        only after the owner approves it.</li>
+    <li><strong>Google Tasks:</strong> reads and adds the owner's to-dos.</li>
+  </ul>
+  <p>It does not access any other Google data.</p>
 
   <h2>How data is used</h2>
-  <p>Email content is processed on the owner's own computer by n8n. To sort emails and write draft replies,
-     the sender, subject and text of an email are sent to Anthropic's Claude API, subject to
+  <p>The automation runs on the owner's own computer with n8n. To sort emails, summarise them and write reply
+     suggestions, the sender, subject and text of an email (and, when the owner asks, calendar and task details)
+     are sent to Anthropic's Claude API, subject to
      <a href="https://www.anthropic.com/legal/privacy">Anthropic's privacy policy</a>.
+     Summaries and approval requests are delivered to the owner's private Telegram chat
+     (<a href="https://telegram.org/privacy">Telegram privacy policy</a>). Voice notes the owner sends are transcribed
+     with Google's Gemini API (<a href="https://policies.google.com/privacy">Google privacy policy</a>).
      The data is used only for this automation.</p>
 
   <h2>Sharing and storage</h2>
   <p>Data is not sold, shared with third parties for advertising, or used for any purpose other than the
-     owner's own email automation. n8n keeps execution logs on the owner's computer, which the owner can delete at any time.</p>
+     owner's own assistant. n8n keeps execution logs and a small table of pending approvals and job applications
+     on the owner's computer, which the owner can delete at any time.</p>
 
   <h2>Google API Services User Data Policy</h2>
   <p>This app's use and transfer of information received from Google APIs adheres to the
